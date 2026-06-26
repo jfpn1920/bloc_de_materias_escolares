@@ -1,0 +1,279 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+body{
+    background:#ffffff;
+    padding:20px;
+}
+/*------------------------------*/
+/*--|estilo_base_presentacion|--*/
+/*------------------------------*/
+.contenedor_presentacion_bloc_de_notas{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.tarjeta_presentacion_bloc_de_notas{
+    width: 100%;
+    max-width: 800px;
+    border-radius: 8px;
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+.imagen_presentacion_bloc_de_notas{
+    width: 290px;
+    height: 399px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+.titulo_presentacion_bloc_de_notas{
+    font-size: 2rem;
+    font-weight: bold;
+    text-align: center;
+    color: #000000;
+}
+.subtitulo_presentacion_bloc_de_notas{
+    font-size: 4rem;
+    font-weight: bold;
+    text-align: center;
+    margin-top: -30px;
+    color: #000000;
+}
+.boton_presentacion_bloc_de_notas{
+    text-decoration: none;
+    background: linear-gradient(
+        to bottom,
+        #bfc5d1,
+        #555b69
+    );
+    color: #000000;
+    font-size: 2rem;
+    font-weight: bold;
+    margin-top: -15px;
+    padding: 15px 35px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.boton_presentacion_bloc_de_notas:hover{
+    transform: scale(1.05);
+}
+/*---------------------------------------*/
+/*--|estilo_bloc_de_materias_escolares|--*/
+/*---------------------------------------*/
+.contenedor_bloc_de_materias_escolares{
+    width:300px;
+    margin-top: -5px;
+    margin-left: -5px;
+    border:1px solid #6c6c6c;
+    background:#d9d9d9;
+}
+.titulo_bloc_de_materias_escolares{
+    background:#6f8fbc;
+    text-align:center;
+    font-weight:bold;
+    text-transform:lowercase;
+    padding:8px;
+    border-bottom:1px solid #6c6c6c;
+}
+.formulario_bloc_de_materias_escolares{
+    padding:12px;
+}
+.label_bloc_de_materias_escolares{
+    display:block;
+    font-size:14px;
+    margin-top:10px;
+    margin-bottom:5px;
+}
+.input_bloc_de_materias_escolares{
+    width:100%;
+    box-sizing:border-box;
+    padding:8px;
+    border:1px solid #a5a5a5;
+    background:white;
+}
+.contenedor_horario_bloc_de_materias_escolares{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+.icono_horario_bloc_de_materias_escolares{
+    width:24px;
+    height:24px;
+    border-radius:50%;
+    border:2px solid black;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:white;
+}
+.input_horario_bloc_de_materias_escolares{
+    flex:1;
+    padding:8px;
+    border:1px solid #a5a5a5;
+}
+.select_bloc_de_materias_escolares{
+    width:100%;
+    padding:8px;
+    border:1px solid #a5a5a5;
+    background:white;
+}
+.boton_bloc_de_materias_escolares{
+    width:65%;
+    display:block;
+    margin:15px auto 0 auto;
+    padding:10px;
+    border:none;
+    cursor:pointer;
+    background:#6f8fbc;
+    color:black;
+    font-weight:bold;
+    text-transform:lowercase;
+}
+.boton_bloc_de_materias_escolares:hover{
+    opacity:0.9;
+}
+/*---------------------------------*/
+/*--|estilo_resumen_de_contenido|--*/
+/*---------------------------------*/
+.contenedor_resumen_de_contenido{
+    width:100%;
+    margin-top: 10px;
+    margin-left: -5px;
+    flex-wrap:wrap;
+    gap:10px;
+}
+.tarjeta_resumen_de_contenido{
+    width: 300px;
+    border:1px solid #7b7b7b;
+    background:#d9d9d9;
+    margin-top: 10px;
+}
+.titulo_resumen_de_contenido{
+    background:#6f8fbc;
+    text-align:center;
+    font-weight:bold;
+    padding:5px;
+    border-bottom:1px solid #7b7b7b;
+}
+.contenido_resumen_de_contenido{
+    height:160px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+.numero_resumen_de_contenido{
+    font-size:140px;
+    font-weight:bold;
+    line-height:1;
+}
+/*------------------------------------------*/
+/*--|estilo_tablero_de_materias_escolares|--*/
+/*------------------------------------------*/
+.contenedor_tablero_de_materias_escolares{
+    width:78.4%;
+    margin-top:-1105px; 
+    margin-left:304px;
+    height:1105px;
+    border:1px solid #7b7b7b;
+    background:#d3d3d3;
+}
+.titulo_tablero_de_materias_escolares{
+    background:#7295c8;
+    text-align:center;
+    font-weight:bold;
+    color:#222;
+    padding:6px;
+    border-bottom:1px solid #7b7b7b;
+}
+.tabla_tablero_de_materias_escolares{
+    width:100%;
+    border-collapse:collapse;
+    table-layout:auto;
+}
+.tabla_tablero_de_materias_escolares th{
+    background:#d3d3d3;
+    border-right:1px solid #7b7b7b;
+    border-bottom:1px solid #7b7b7b;
+    padding:8px;
+    text-align:center;
+    font-size:15px;
+    font-weight:bold;
+    color:#333;
+}
+.tabla_tablero_de_materias_escolares th:last-child{
+    border-right:none;
+}
+.tabla_tablero_de_materias_escolares td{
+    padding:8px;
+    height:37.1px;
+    text-align:center;
+    border-right:1px solid #7b7b7b;
+    border-bottom:1px solid #7b7b7b;
+    background:#d3d3d3;
+    color:#333;
+}
+.tabla_tablero_de_materias_escolares td:last-child{
+    border-right:none;
+}
+.mensaje_vacio_tablero_de_materias_escolares{
+    padding:0 !important;
+}
+.contenido_tablero_de_materias_escolares_vacio{
+    height:1037px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.contenido_tablero_de_materias_escolares_vacio p{
+    font-size:16px;
+    font-weight:bold;
+    color:#333;
+    margin:0;
+}
+.columna_numero_tablero_de_materias_escolares{
+    width:40px;
+}
+.columna_materia_tablero_de_materias_escolares{
+    width:180px;
+}
+.columna_descripcion_tablero_de_materias_escolares{
+    width:260px;
+}
+.columna_profesor_tablero_de_materias_escolares{
+    width:180px;
+}
+.columna_horario_tablero_de_materias_escolares{
+    width:150px;
+}
+.columna_aula_tablero_de_materias_escolares{
+    width:120px;
+}
+.columna_estado_tablero_de_materias_escolares{
+    width:150px;
+}
+.columna_acciones_tablero_de_materias_escolares{
+    width:190px;
+}
+.tabla_tablero_de_materias_escolares tbody tr:hover{
+    background:#cecece;
+}
+.acciones_tablero_de_materias_escolares{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+}
+.boton_ver_tablero_de_materias_escolares,
+.boton_editar_tablero_de_materias_escolares,
+.boton_eliminar_tablero_de_materias_escolares{
+    cursor:pointer;
+}

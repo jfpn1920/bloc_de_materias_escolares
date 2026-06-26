@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bloc de materias escolares</title>
+    <link rel="stylesheet" href="bloc_de_materias_escolares.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="bloc_de_materias_escolares.js" defer></script>
+</head>
+<body>
+    <!---------------------------------------------->
+    <!--|estructurando_bloc_de_materias_escolares|-->
+    <!---------------------------------------------->
+    <div class="contenedor_bloc_de_materias_escolares">
+        <div class="titulo_bloc_de_materias_escolares">
+            bloc de materias escolares
+        </div>
+        <form
+            id="formulario_bloc_de_materias_escolares"
+            class="formulario_bloc_de_materias_escolares"
+        >
+            <label class="label_bloc_de_materias_escolares">
+                Nombre de la materia
+            </label>
+            <input
+                type="text"
+                id="nombre_materia_bloc_de_materias_escolares"
+                class="input_bloc_de_materias_escolares"
+                placeholder="Escribe la materia..."
+            >
+            <label class="label_bloc_de_materias_escolares">
+                Añade una descripcion
+            </label>
+            <input
+                type="text"
+                id="descripcion_materia_bloc_de_materias_escolares"
+                class="input_bloc_de_materias_escolares"
+                placeholder="Escribe una descripcion corta..."
+            >
+            <label class="label_bloc_de_materias_escolares">
+                quien es el profesor
+            </label>
+            <input
+                type="text"
+                id="profesor_materia_bloc_de_materias_escolares"
+                class="input_bloc_de_materias_escolares"
+                placeholder="Escribe el nombre del profesor..."
+            >
+            <label class="label_bloc_de_materias_escolares">
+                Colocar el horario
+            </label>
+            <div class="contenedor_horario_bloc_de_materias_escolares">
+                <div class="icono_horario_bloc_de_materias_escolares">
+                    <i class="fa-regular fa-clock"></i>
+                </div>
+                <input
+                    type="time"
+                    id="horario_materia_bloc_de_materias_escolares"
+                    class="input_horario_bloc_de_materias_escolares"
+                >
+            </div>
+            <label class="label_bloc_de_materias_escolares">
+                Añade el aula
+            </label>
+            <input
+                type="text"
+                id="aula_materia_bloc_de_materias_escolares"
+                class="input_bloc_de_materias_escolares"
+                placeholder="Escribe el aula..."
+            >
+            <label class="label_bloc_de_materias_escolares">
+                Seleccionar el estado
+            </label>
+            <select
+                id="estado_materia_bloc_de_materias_escolares"
+                class="select_bloc_de_materias_escolares"
+            >
+                <option value="">
+                    Ninguna estado...
+                </option>
+                <option value="Activos">
+                    Activos
+                </option>
+                <option value="Inactivos">
+                    Inactivos
+                </option>
+            </select>
+            <button
+                type="submit"
+                class="boton_bloc_de_materias_escolares"
+            >
+                crear materias
+            </button>
+        </form>
+    </div>
+    <!---------------------------------------->
+    <!--|estructurando_resumen_de_contenido|-->
+    <!---------------------------------------->
+    <section class="contenedor_resumen_de_contenido">
+        <div class="tarjeta_resumen_de_contenido">
+            <div class="titulo_resumen_de_contenido">
+                Total de materias
+            </div>
+            <div class="contenido_resumen_de_contenido">
+                <span
+                    id="total_materias_resumen_de_contenido"
+                    class="numero_resumen_de_contenido"
+                >
+                    0
+                </span>
+            </div>
+        </div>
+        <div class="tarjeta_resumen_de_contenido">
+            <div class="titulo_resumen_de_contenido">
+                Materias activas
+            </div>
+            <div class="contenido_resumen_de_contenido">
+                <span
+                    id="materias_activas_resumen_de_contenido"
+                    class="numero_resumen_de_contenido"
+                >
+                    0
+                </span>
+            </div>
+        </div>
+        <div class="tarjeta_resumen_de_contenido">
+            <div class="titulo_resumen_de_contenido">
+                Materias inactivas
+            </div>
+            <div class="contenido_resumen_de_contenido">
+                <span
+                    id="materias_inactivas_resumen_de_contenido"
+                    class="numero_resumen_de_contenido"
+                >
+                    0
+                </span>
+            </div>
+        </div>
+    </section>
+    <!------------------------------------------------->
+    <!--|estructurando_tablero_de_materias_escolares|-->
+    <!------------------------------------------------->
+    <section class="contenedor_tablero_de_materias_escolares">
+        <div class="titulo_tablero_de_materias_escolares">
+            Tablero de materias escolares
+        </div>
+        <table class="tabla_tablero_de_materias_escolares">
+            <thead>
+                <tr>
+                    <th
+                        class="columna_numero_tablero_de_materias_escolares"
+                    >
+                        N°
+                    </th>
+                    <th
+                        class="columna_materia_tablero_de_materias_escolares"
+                    >
+                        Materias
+                    </th>
+                    <th
+                        class="columna_descripcion_tablero_de_materias_escolares"
+                    >
+                        Descripción
+                    </th>
+                    <th
+                        class="columna_profesor_tablero_de_materias_escolares"
+                    >
+                        Profesor
+                    </th>
+                    <th
+                        class="columna_horario_tablero_de_materias_escolares"
+                    >
+                        Horario
+                    </th>
+                    <th
+                        class="columna_aula_tablero_de_materias_escolares"
+                    >
+                        Aula
+                    </th>
+                    <th
+                        class="columna_estado_tablero_de_materias_escolares"
+                    >
+                        Estado
+                    </th>
+                    <th
+                        class="columna_acciones_tablero_de_materias_escolares"
+                    >
+                        Acciones
+                    </th>
+                </tr>
+            </thead>
+            <tbody id="cuerpo_tabla_tablero_de_materias_escolares">
+                <tr>
+                    <td
+                        colspan="8"
+                        class="mensaje_vacio_tablero_de_materias_escolares"
+                    >
+                        <div
+                            class="contenido_tablero_de_materias_escolares_vacio"
+                        >
+                            <p>
+                                Ninguna materia añadida en el tablero
+                            </p>
+                        </div>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+</body>
+</html>
